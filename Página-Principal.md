@@ -1,3 +1,3 @@
 ## Literatura e Referências
 
-Mantenedor: @WillerFiorotti
+Mantenedor: [@WillerFiorotti](https://github.com/WillerFiorotti)
